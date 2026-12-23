@@ -65,12 +65,9 @@ Pays out Aptos Coin steadily over time. The recipient can withdraw as it unlocks
   </picture>
 </p>
 
-## Streak and activity
+## Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=diyaaaaaaaaaaaaaa&hide_border=true&border_radius=12&background=140833&stroke=6b2fc9&ring=ff3fc0&fire=ffd36b&currStreakNum=ffe3f7&currStreakLabel=ff3fc0&sideNums=5ff0ff&sideLabels=5ff0ff&dates=a58fd0" alt="Contribution streak">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=diyaaaaaaaaaaaaaa&hide_border=true&radius=12&bg_color=140833&color=ffe3f7&title_color=ff3fc0&line=ff3fc0&point=ffd36b&area=true&area_color=6b2fc9" width="100%" alt="Contribution activity graph">
-</p>
