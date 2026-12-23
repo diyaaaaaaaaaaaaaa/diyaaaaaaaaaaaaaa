@@ -11,6 +11,12 @@ Hi, I'm **Prachi**, a pre-final year student at **IIIT Naya Raipur**. I'm intere
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-b0187f?style=for-the-badge)](https://www.linkedin.com/in/prachic0704)
 [![LeetCode](https://img.shields.io/badge/LeetCode-6b2fc9?style=for-the-badge)](https://leetcode.com/u/ButtterCup/)
 
+### 💼 Open to backend internships, available immediately
+
+I build backends with **Python, FastAPI, Node.js and PostgreSQL**, and I'm most interested in payments and security. [Message me on LinkedIn](https://www.linkedin.com/in/prachic0704)
+
+🏆 **Winner, Girls' Track, Hack-A-Sol 2026**, and 2nd overall in the Web3 track
+
 ## Things I've built
 
 **[BharpAI](https://github.com/diyaaaaaaaaaaaaaa/bharpAI)** · payments<br>
