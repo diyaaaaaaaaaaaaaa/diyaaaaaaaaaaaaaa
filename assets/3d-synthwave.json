@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-synthwave.svg",
+  "growingAnimation": true,
+  "backgroundColor": "#140833",
+  "foregroundColor": "#ffe3f7",
+  "strongColor": "#5ff0ff",
+  "weakColor": "#a58fd0",
+  "radarColor": "#ff3fc0",
+  "contribColors": ["#2f1a63", "#6b2fc9", "#b13df0", "#ff3fc0", "#ffd36b"]
+}
